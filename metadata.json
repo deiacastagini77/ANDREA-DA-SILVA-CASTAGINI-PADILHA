@@ -1,0 +1,6 @@
+{
+  "name": "Guia IA Paraná",
+  "description": "Diretrizes e recomendações de uso da Inteligência Artificial para professores e estudantes da Rede Estadual de Ensino do Paraná (SEED/PR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
